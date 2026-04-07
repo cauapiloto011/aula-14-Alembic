@@ -29,5 +29,11 @@
 #e altere para:
 #target_metadata = Base.metadata
 
-#criando as migrações
+#criando as migrações - qualquer alteração no banco
 #-----------------------------------
+
+#no terminal rodar o comando:
+#python -m alembic revision --autogenerate -m "criando as tabelas"
+
+#para executar as alterações no banco rode o comando:
+#python -m alembic upgrade head

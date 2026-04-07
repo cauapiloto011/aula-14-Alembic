@@ -15,6 +15,7 @@ class Curso(Base):
     id = Column(Integer, primary_key=True, autoincrement=True)
     nome = Column(String(100), nullable=False)
     carga_horaria = Column(Integer, nullable=False)
+    descricao = Column(String(150))
 
     alunos = relationship("Aluno", back_populates="curso")
 
@@ -22,7 +23,7 @@ class Curso(Base):
         return f"Curso = id: {self.id} - nome: {self.nome} - Carga Horária: {self.carga_horaria}"
     
 class Aluno(Base):
-    __tablename__ = "cursos"
+    __tablename__ = "alunos"
 
     id = Column(Integer, primary_key=True, autoincrement=True)
     nome = Column(String(100), nullable=False)
